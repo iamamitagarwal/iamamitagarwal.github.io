@@ -4,7 +4,7 @@ title: "CV"
 layout: single
 classes: wide
 search: true
-last_modified_at: 2026-11-11
+last_modified_at: 2026-11-30
 description: "Curriculum vitae and downloadable resume for Amit Agarwal."
 tags: ["CV", "Resume", "Amit Agarwal"]
 keywords: ["CV", "Resume", "Curriculum Vitae", "Amit Agarwal", "Oracle AI"]
@@ -25,12 +25,12 @@ keywords: ["CV", "Resume", "Curriculum Vitae", "Amit Agarwal", "Oracle AI"]
       <div>
         <h3>Senior Principal Applied Scientist, Generative AI</h3>
         <p class="meta">Current role · Oracle AI Foundations</p>
-        <p>Lead applied-science work across agents, multimodal AI and evaluation, bringing research priorities and architecture into product engineering. Build reusable capabilities with science, engineering and application teams.</p>
+        <p>Research and lead applied-science work across evaluation, model adaptation, retrieval, agents and multimodal AI, bringing research priorities and architecture into product engineering. Build reusable capabilities with science, engineering and application teams.</p>
         <ul>
+          <li>Lead evaluation across retrieval, multimodal understanding and responsible AI, connecting controlled experiments and failure analysis with development decisions.</li>
+          <li>Develop model-adaptation methods through multilingual language-model fine-tuning and enterprise ranking-model training, connecting data design and evaluation with application needs.</li>
           <li>Lead research and architecture for shared knowledge, agent routing, context and memory across cloud-support and application teams.</li>
           <li>Led multimodal applied-science contributions for Fusion applications and application-facing retrieval and semantic-context work in the Oracle AI Database 26ai ecosystem.</li>
-          <li>Develop model-adaptation methods through multilingual language-model fine-tuning and enterprise ranking-model training, connecting data design and evaluation with application needs.</li>
-          <li>Lead evaluation across retrieval, multimodal understanding and responsible AI, connecting controlled experiments and failure analysis with development decisions.</li>
         </ul>
         <p><a class="text-link" href="{{ '/projects/' | relative_url }}">Selected projects and research contributions</a></p>
       </div>

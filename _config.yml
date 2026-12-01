@@ -8,7 +8,7 @@ locale: en
 timezone: America/Los_Angeles
 
 name: "Amit Agarwal"
-description: "Amit Agarwal leads applied AI research in Oracle AI Foundations, connecting agents, multimodal models and evaluation with product engineering."
+description: "Amit Agarwal is an AI researcher and technical lead in Oracle AI Foundations, working on LLM evaluation, post-training, retrieval and agents, and on the enterprise AI systems built with them."
 keywords:
   - "Amit Agarwal"
   - "Amit"
