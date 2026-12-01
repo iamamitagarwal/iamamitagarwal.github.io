@@ -25,7 +25,7 @@ keywords: ["CV", "Resume", "Curriculum Vitae", "Amit Agarwal", "Oracle AI"]
       <div>
         <h3>Senior Principal Applied Scientist, Generative AI</h3>
         <p class="meta">Current role · Oracle AI Foundations</p>
-        <p>Research and lead applied-science work across evaluation, model adaptation, retrieval, agents and multimodal AI, bringing research priorities and architecture into product engineering. Build reusable capabilities with science, engineering and application teams.</p>
+        <p>Lead applied-science research across evaluation, model adaptation, retrieval, agents and multimodal AI, bringing research priorities and architecture into product engineering. Build reusable capabilities with science, engineering and application teams.</p>
         <ul>
           <li>Lead evaluation across retrieval, multimodal understanding and responsible AI, connecting controlled experiments and failure analysis with development decisions.</li>
           <li>Develop model-adaptation methods through multilingual language-model fine-tuning and enterprise ranking-model training, connecting data design and evaluation with application needs.</li>
