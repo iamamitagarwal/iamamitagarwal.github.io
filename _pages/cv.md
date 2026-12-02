@@ -4,7 +4,7 @@ title: "CV"
 layout: single
 classes: wide
 search: true
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 description: "Curriculum vitae and downloadable resume for Amit Agarwal."
 tags: ["CV", "Resume", "Amit Agarwal"]
 keywords: ["CV", "Resume", "Curriculum Vitae", "Amit Agarwal", "Oracle AI"]

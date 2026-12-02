@@ -8,7 +8,7 @@ classes: wide profile-overview
 description: "Amit Agarwal researches LLM and multimodal evaluation, model adaptation and post-training, and leads applied science and architecture for agentic and multimodal enterprise AI at Oracle AI Foundations."
 tags: ["About", "Profile", "GenAI", "Oracle AI", "Amit Agarwal"]
 keywords: ["Amit Agarwal", "Oracle AI", "OCI", "Generative AI", "Model adaptation", "Post-training", "Evaluation", "Retrieval", "Multilingual", "Multimodal", "Agentic AI", "AI agents", "AI safety"]
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 <section class="home-intro" aria-labelledby="intro-heading">
